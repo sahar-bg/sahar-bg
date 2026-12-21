@@ -5,7 +5,11 @@
 
 ### Software Engineering Student | Full Stack Developer | AI Enthusiast
 
-📍 Tunisia | 🎓 ESPRIT
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Sahar Boughanmi](https://www.linkedin.com/in/sahar-boughanmi-a46139224/)
+- 💻 GitHub: [@sahar-bg](https://github.com/sahar-bg)
+- 📍 Location: Tunis, Tunisia
 
 Building web applications and exploring AI-powered software solutions.
 
