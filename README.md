@@ -35,14 +35,14 @@ Full-stack learning platform with DevOps and AI-related components.
 
 **Tech:** React, NestJS, MongoDB, Docker, Jenkins, Kubernetes.
 
-[View Repository](https://github.com/sahar-bg/SkillUpTN)
+[View Repository](- 🚀 [SkillUpTN](https://github.com/medamin87737/-PIfullstackJS-4TWIN6-2026-EspritHub) – A full-stack web development project.)
 
 ### NutriTrace
 Food traceability application.
 
 **Tech:** Laravel, MySQL, Docker, Jenkins.
 
-[View Repository](https://github.com/sahar-bg/NutriTrace)
+[View Repository](- 🥗 [NutriTrace](https://github.com/medamin87737/Esprit_5Twin6_EspritHub) – A web application developed as part of an academic project.)
 
 ## 🛠️ Technical Skills
 
